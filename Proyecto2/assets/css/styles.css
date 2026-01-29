@@ -1,0 +1,102 @@
+body {
+    background-image: url(./assets/css/img/Fondo2.jpg);
+}
+.Marco {
+    border: 5px ridge #000000;
+    padding: 15px;
+    margin: 20px;
+    background-image: url(./assets/css/img/fondo.jpg);
+}
+
+.titulo {
+    font-family: 'Arial Black', sans-serif;
+    color: #FF5733;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 50px;
+    -webkit-text-stroke: black 1.0px;
+}
+.descripcion {
+    font-family: 'Verdana', sans-serif;
+    color: #ffffff;
+    text-align: center;
+    font-size: 30px;
+    margin-top: 10px;
+    -webkit-text-stroke: rgb(0, 0, 0) 1.0px;
+}   
+.Switch {
+     display: flex;
+     align-items: center;     
+     justify-content: flex-start;
+     gap: 100px;
+     margin-left: 200px;
+     margin-top: 100px;
+}
+.imagen1{
+    width: 300px;
+    height: auto;
+    border: #000000 10px inset;
+}
+.Producto1 {
+    font-size: xx-large;
+    color: #000000;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    -webkit-text-stroke: rgb(255, 255, 255) 0.5px;
+    border: #ffffff 5px inset;
+}
+.PlayStation {
+     display: flex;
+     align-items: center;     
+     justify-content: flex-start;
+     gap: 100px;
+     margin-left: 200px;
+     margin-top: 100px;
+}
+.imagen2{
+    width: 300px;
+    height: auto;
+    border: #000000 10px inset;
+}
+.Producto2 {
+    font-size: xx-large;
+    color: #000000;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    -webkit-text-stroke: rgb(255, 255, 255) 0.5px;
+    border: #ffffff 5px dashed;
+}
+.Xbox {
+     display: flex;
+     align-items: center;     
+     justify-content: flex-start;
+     gap: 100px;
+     margin-left: 200px;
+     margin-top: 100px;
+}
+.imagen3{
+    width: 300px;
+    height: auto;
+    border: #000000 10px inset;
+}
+.Producto3 {
+    font-size: xx-large;
+    color: #000000;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    -webkit-text-stroke: rgb(255, 255, 255) 0.5px;
+    border: #ffffff 5px groove;
+}
+.Texto{
+    height: 80px;
+    background-size: 80px 80px;
+    border: #ffffff 10px inset;
+    background-image: url(./assets/css/img/pie.png);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    color: #ffffff;
+    -webkit-text-stroke: rgb(0, 0, 0) 2.0px;
+    text-align: center;
+    background-repeat: repeat-x ;
+    
+}
